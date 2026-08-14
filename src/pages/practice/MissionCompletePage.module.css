@@ -22,14 +22,14 @@
   display: grid;
   place-items: center;
   box-shadow: var(--shadow-card);
-  animation: uply-fade-up 360ms ease-out both;
+  animation: rehearse-fade-up 360ms ease-out both;
 }
 
 .title {
   font-family: var(--font-heading);
   font-size: var(--fs-display);
   font-weight: var(--fw-bold);
-  animation: uply-fade-up 360ms ease-out both;
+  animation: rehearse-fade-up 360ms ease-out both;
 }
 
 .reward {

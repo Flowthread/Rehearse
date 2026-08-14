@@ -34,7 +34,7 @@ const DEFAULT_HOME_TODOS = [
   "Draft a 3-line thank-you note for a mentor",
 ];
 
-const HOME_TODO_STORAGE_KEY = "uply.review.todos";
+const HOME_TODO_STORAGE_KEY = "rehearse.review.todos";
 
 function SprocketStrip() {
   return (
@@ -122,8 +122,8 @@ export function HomeScreen({
     };
     loadTodos();
     const onUpdated = () => loadTodos();
-    window.addEventListener("uply:todos-updated", onUpdated);
-    return () => window.removeEventListener("uply:todos-updated", onUpdated);
+    window.addEventListener("rehearse:todos-updated", onUpdated);
+    return () => window.removeEventListener("rehearse:todos-updated", onUpdated);
   }, []);
 
   const handleCompleteTodo = (id: number) => {
@@ -135,7 +135,7 @@ export function HomeScreen({
           JSON.stringify(nextTodos.map((todo) => todo.text)),
         );
         window.dispatchEvent(
-          new CustomEvent("uply:todos-updated", { detail: nextTodos.map((todo) => todo.text) }),
+          new CustomEvent("rehearse:todos-updated", { detail: nextTodos.map((todo) => todo.text) }),
         );
       }
       return nextTodos;

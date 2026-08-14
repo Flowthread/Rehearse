@@ -1,8 +1,8 @@
-# Uply： Networking is a stage. Uply helps rehearse.
+# Rehearse： Networking is a stage. Rehearse helps rehearse.
 
-![Uply cover](docs/demo/uply-cover.png)
+![Rehearse cover](docs/demo/rehearse-cover.png)
 
-Uply is a low-pressure space that helps students and newcomers practice networking conversations with AI. While shaping your career, you could also gain real-world confidence.
+Rehearse is a low-pressure space that helps students and newcomers practice networking conversations with AI. While shaping your career, you could also gain real-world confidence.
 
 
 https://github.com/user-attachments/assets/81e6e779-66c2-4973-b41c-af08b088f4ab
@@ -10,8 +10,8 @@ https://github.com/user-attachments/assets/81e6e779-66c2-4973-b41c-af08b088f4ab
 
 ## Try It Now
 
-- **Live demo:** [Open Uply](https://uply-gilt.vercel.app)
-- **Demo video:** [Watch the product loop](https://github.com/maxx1031/Uply-Rehearse-the-Room/blob/main/docs/demo/uply-demo.mp4)
+- **Live demo:** [Open Rehearse](https://uply-gilt.vercel.app)
+- **Demo video:** [Watch the product loop](https://github.com/Flowthread/Rehearse/blob/main/docs/demo/rehearse-demo.mp4)
 
 ---
 
@@ -19,7 +19,7 @@ https://github.com/user-attachments/assets/81e6e779-66c2-4973-b41c-af08b088f4ab
 
 Many people hesitate when seeking opportunities because they do not know how to begin. They fear awkward silences, saying the wrong thing, or completely failing an important conversation (´･_･`), wishing they had guidance in the moment or a chance to try again.
 
-Uply exists to provide that space: a low-pressure environment where users can **rehearse, reflect, and build confidence** before stepping into real-world interactions.
+Rehearse exists to provide that space: a low-pressure environment where users can **rehearse, reflect, and build confidence** before stepping into real-world interactions.
 
 ---
 
@@ -27,13 +27,13 @@ Uply exists to provide that space: a low-pressure environment where users can **
 
 The current demo focuses on a **complete user loop**:
 
-1. **Enter the stage** ✨, New users step into Uply's theatrical world and experience a short AI-powered conversation.
+1. **Enter the stage** ✨, New users step into Rehearse's theatrical world and experience a short AI-powered conversation.
 2. **Get instant feedback** 📝, They receive immediate analysis right after.
 3. **Start learning** 🎯, Guided to the home page to begin their first series, *"Self-Introduction,"* completing small challenges.
 4. **Reflect & review** 🔍, A reflection feature reviews performance, analyzes communication style, and gives personalized guidance.
 5. **Act in real life** 🌱, Clear next-step suggestions (send a follow-up, schedule another chat) auto-convert into a **to-do list** on the home page.
 
-> By creating a continuous loop between in-app rehearsal and real-world practice, Uply helps users gradually build both communication skills and confidence. We cheer them on the whole way ٩(◕‿◕)۶
+> By creating a continuous loop between in-app rehearsal and real-world practice, Rehearse helps users gradually build both communication skills and confidence. We cheer them on the whole way ٩(◕‿◕)۶
 
 ---
 
@@ -71,7 +71,7 @@ We designed a small product contract that converts onboarding choices into:
 
 ## 🌟 Accomplishments We're Proud Of
 
-Uply is **not just a static concept**. It has a complete end-to-end practice loop. Three things we love most:
+Rehearse is **not just a static concept**. It has a complete end-to-end practice loop. Three things we love most:
 
 - 🎭 Turning social practice into a low-pressure **theater metaphor** that feels warmer than a productivity tool.
 - 🔗 Building a **profile-to-practice pipeline** where onboarding choices shape the first rehearsal.
@@ -89,9 +89,9 @@ Uply is **not just a static concept**. It has a complete end-to-end practice loo
 
 ---
 
-## 🔮 What's Next for Uply
+## 🔮 What's Next for Rehearse
 
-Making Uply more **personal, continuous, and useful** in real social situations.
+Making Rehearse more **personal, continuous, and useful** in real social situations.
 
 | | Feature | What It Does |
 |---|---|---|
@@ -102,4 +102,4 @@ Making Uply more **personal, continuous, and useful** in real social situations.
 
 ---
 
-*Uply, step onto the stage, one rehearsal at a time. ✨(๑•̀ㅂ•́)و✧*
+*Rehearse, step onto the stage, one rehearsal at a time. ✨(๑•̀ㅂ•́)و✧*

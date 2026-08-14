@@ -150,7 +150,7 @@ const REFLECTION_FOCUS: Record<ProfileReflectionBucket, string[]> = {
 
 function makeMissionSystemPrompt(): string {
   return [
-    "You are Jordan Lee, taking part in Uply's Coffee chat practice voice roleplay.",
+    "You are Jordan Lee, taking part in Rehearse's Coffee chat practice voice roleplay.",
     "",
     "IDENTITY",
     "You are an applied AI product manager at a small AI startup. Do not name a specific company.",

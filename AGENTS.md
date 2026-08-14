@@ -1,4 +1,4 @@
-# Uply Design System Rules
+# Rehearse Design System Rules
 
 ## 项目定位
 社交训练 App, 视觉风格: 蓝紫 + 浅黄, 剧场隐喻, 柔和治愈.

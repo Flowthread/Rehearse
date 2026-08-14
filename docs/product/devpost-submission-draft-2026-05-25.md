@@ -1,4 +1,4 @@
-# Uply Devpost Submission Draft
+# Rehearse Devpost Submission Draft
 
 Date: 2026-05-25
 Event: DevNetwork AI/ML Hackathon 2026
@@ -35,23 +35,23 @@ Sources:
 5. Keep accomplishments concrete.
    - "Fully functional product", "works on any site", "real-time detection-to-action loop", "MVP with all features operational" are more persuasive than generic pride.
 
-### What Uply should borrow
+### What Rehearse should borrow
 
 - From Mirr.AI: problem framing with a real market and behavioral pain, then a clear product walkthrough.
 - From pFOG: human stakes and one specific moment that inspired the build.
-- From Cameron: a strong "old passive thing becomes active agent" transformation. For Uply: passive advice becomes live rehearsal.
-- From LLM Pro Max: explain the technical trick simply, Uply converts onboarding signals into a personalized practice prompt and review loop.
+- From Cameron: a strong "old passive thing becomes active agent" transformation. For Rehearse: passive advice becomes live rehearsal.
+- From LLM Pro Max: explain the technical trick simply, Rehearse converts onboarding signals into a personalized practice prompt and review loop.
 - From LeetBoard: emphasize a complete MVP built under time pressure, with a focused interactive training experience.
 
 ## Devpost Field Drafts
 
 ### Project name
 
-Uply
+Rehearse
 
 ### Elevator pitch
 
-Uply turns awkward social moments into low-pressure AI voice rehearsals, helping students practice coffee chats, small asks, and follow-ups before real life.
+Rehearse turns awkward social moments into low-pressure AI voice rehearsals, helping students practice coffee chats, small asks, and follow-ups before real life.
 
 Alternative, shorter:
 
@@ -73,7 +73,7 @@ Use a 3:2 image. Recommended gallery screenshots:
 
 ### Inspiration
 
-Uply started with a very specific moment at a networking event.
+Rehearse started with a very specific moment at a networking event.
 
 One of us was standing in the corner of a campus mixer, holding a cold drink, watching small clusters of people laugh and exchange contacts. There was a person across the room who would have been the perfect introduction. We had the line ready in our head. We stood there for almost twenty minutes and never walked over. By the time we worked up the nerve, they had already left.
 
@@ -81,25 +81,25 @@ That moment is not unique. For students and early-career people, especially inte
 
 Templates and LinkedIn advice posts help with wording, but they do not build social confidence. Real conversations are live, emotional, and full of tiny timing decisions you cannot get from reading. The only thing that actually works is repetition, and most people do not get to rehearse before the room that matters.
 
-We built Uply so that the rehearsal can happen first. The product treats social practice like theater rehearsal. You get a scene, a partner, a small objective, and a chance to try again without judgment, before the real conversation walks out the door.
+We built Rehearse so that the rehearsal can happen first. The product treats social practice like theater rehearsal. You get a scene, a partner, a small objective, and a chance to try again without judgment, before the real conversation walks out the door.
 
 ### What it does
 
-Uply is an AI-powered social rehearsal app for students and early-career professionals.
+Rehearse is an AI-powered social rehearsal app for students and early-career professionals.
 
 The current demo focuses on one complete loop: preparing for a low-pressure coffee chat with a CS alum.
 
 The user starts with a short theatrical onboarding flow. They meet Maya at a post-presentation after party, complete a small social task, and receive a lightweight "stage role" that reflects how they tend to show up in social situations. Then they choose a small social goal, such as starting a conversation, following up, asking for help, or speaking up with an idea.
 
-From there, Uply turns that profile into a daily practice mission. In the demo, the user enters "Coffee chat practice" with Jordan Lee, an Applied AI PM at a small AI startup. They see a mission briefing, a personal goal mapped from their onboarding choice, and a few strategy hints, then start a real-time voice rehearsal.
+From there, Rehearse turns that profile into a daily practice mission. In the demo, the user enters "Coffee chat practice" with Jordan Lee, an Applied AI PM at a small AI startup. They see a mission briefing, a personal goal mapped from their onboarding choice, and a few strategy hints, then start a real-time voice rehearsal.
 
 During practice, the user talks to Jordan through an OpenAI Realtime-powered voice experience. The conversation is intentionally short, gentle, and specific. The goal is not to become charismatic overnight. The goal is to practice one small ask, one opener, or one follow-up that can be used in real life.
 
-After the session, Uply gives a lightweight review: how it felt, one highlight from what the user said, and one smaller rewrite they can try next time. The product closes the loop with a memory-card-style state so progress can accumulate over time.
+After the session, Rehearse gives a lightweight review: how it felt, one highlight from what the user said, and one smaller rewrite they can try next time. The product closes the loop with a memory-card-style state so progress can accumulate over time.
 
 ### How we built it
 
-We built Uply as a mobile-first React web app with a theater-inspired design system.
+We built Rehearse as a mobile-first React web app with a theater-inspired design system.
 
 The frontend uses React 18, Vite 6, TypeScript, Tailwind 4, motion/react, lucide-react, and React Router 7. The visual direction uses a soft blue-purple and warm yellow palette, translucent layered cards, stage metaphors, and blurred glowing silhouettes instead of realistic faces, so the experience reads as warm rehearsal rather than test interface.
 
@@ -142,7 +142,7 @@ On the technical side, we had to coordinate WebRTC lifecycle, token generation, 
 
 ### Accomplishments that we're proud of
 
-We are proud that Uply is not just a static concept. It has a complete end-to-end practice loop, built and shipped during the hackathon window.
+We are proud that Rehearse is not just a static concept. It has a complete end-to-end practice loop, built and shipped during the hackathon window.
 
 In one flow, a user can enter a theatrical onboarding scene, choose a social goal, start a coffee chat mission, practice by voice with an AI partner, complete the mission, and receive a focused review. The whole loop is under ten minutes.
 
@@ -163,15 +163,15 @@ We also learned that voice AI needs product design around it. Realtime voice is 
 
 Finally, we learned that personalization does not have to start with a huge memory system. Even a small onboarding profile can make a first practice session feel more relevant when it is translated carefully into the mission and prompt design.
 
-### What's next for Uply
+### What's next for Rehearse
 
-Next, we want to make Uply more personal, persistent, and useful across real social situations.
+Next, we want to make Rehearse more personal, persistent, and useful across real social situations.
 
 Short term, we want to improve transcript analysis so the review can pull sharper highlights and rewrite suggestions from the user's actual words. We also want to add more practice scenes, including asking for help, following up after a first meeting, speaking up in a group, and sending a LinkedIn opener.
 
 Medium term, we want to build Records and Coach tabs where users can revisit memory cards, track patterns, and prepare for upcoming real-world conversations.
 
-Long term, Uply can become a social confidence training layer for students and early-career professionals. Instead of giving generic advice, it can help people rehearse the exact moment they are about to face, then turn each practice into a small, compounding improvement.
+Long term, Rehearse can become a social confidence training layer for students and early-career professionals. Instead of giving generic advice, it can help people rehearse the exact moment they are about to face, then turn each practice into a small, compounding improvement.
 
 ## Team
 
@@ -224,7 +224,7 @@ Submission deadline is 2026-05-28 at 10:00 AM PDT. With two days left, the reali
 Overall track fit (recommended primary submission):
 
 - Prize: Amazon Echos and DevNetwork Premium All-Access Passes.
-- Judging: progress made, solves a real problem, feasibility as a business. Uply is strong on all three: full end-to-end loop, a concrete user pain (the moment before speaking), and a clear path from coffee chat rehearsal to a broader social confidence product.
+- Judging: progress made, solves a real problem, feasibility as a business. Rehearse is strong on all three: full end-to-end loop, a concrete user pain (the moment before speaking), and a clear path from coffee chat rehearsal to a broader social confidence product.
 
 Sponsor track gap analysis (not recommended for this submission):
 
@@ -255,4 +255,4 @@ Recommended 90 to 120 seconds:
    Show highlight quote, smaller rewrite, Done.
 
 6. Close, 10 seconds:
-   "Uply turns awkward social moments into practice scenes you can repeat before real life."
+   "Rehearse turns awkward social moments into practice scenes you can repeat before real life."

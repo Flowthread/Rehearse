@@ -313,7 +313,7 @@ export function ReviewScreen() {
 
   const handleTodoGenerated = (todoText: string) => {
     if (typeof window === "undefined") return;
-    const key = "uply.review.todos";
+    const key = "rehearse.review.todos";
     const existingRaw = window.localStorage.getItem(key);
     const existing = existingRaw ? (JSON.parse(existingRaw) as string[]) : [];
     const cleaned = todoText.trim();
@@ -323,7 +323,7 @@ export function ReviewScreen() {
       : [];
     const next = [cleaned, ...normalizedExisting.filter((item) => item !== cleaned)].slice(0, 12);
     window.localStorage.setItem(key, JSON.stringify(next));
-    window.dispatchEvent(new CustomEvent("uply:todos-updated", { detail: next }));
+    window.dispatchEvent(new CustomEvent("rehearse:todos-updated", { detail: next }));
   };
 
   return (

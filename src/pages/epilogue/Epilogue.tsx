@@ -1,5 +1,5 @@
 /**
- * Uply Onboarding - EPILOGUE screens
+ * Rehearse Onboarding - EPILOGUE screens
  *
  * Flow:
  *   ReflectionScreen → GoalScreen   (pick first real-world scene)
@@ -22,7 +22,7 @@ import {
   Star,
   User as UserIcon,
 } from "lucide-react";
-import { PrimaryBtn, UplyMark } from "@/components/ui/UplyUI";
+import { PrimaryBtn, RehearseMark } from "@/components/ui/RehearseUI";
 import analysisIcon1 from "@/assets/analysis/1.png";
 import analysisIcon2 from "@/assets/analysis/2.png";
 import analysisIcon3 from "@/assets/analysis/3.png";
@@ -67,7 +67,7 @@ export function GoalScreen({ onPick }: { onPick: (goalId: GoalId) => void }) {
       display: "flex", flexDirection: "column",
     }}>
       {/* <ActLabel color="var(--text-ink-mute)">SET YOUR SCENE</ActLabel> */}
-      <div className="uply-serif" style={{ color: "var(--text-ink)", fontSize: 28, fontWeight: 600, lineHeight: 1.2, marginTop: 10 }}>
+      <div className="rehearse-serif" style={{ color: "var(--text-ink)", fontSize: 28, fontWeight: 600, lineHeight: 1.2, marginTop: 10 }}>
         What's one small social thing you'd like to pull off?
       </div>
       <div style={{ color: "var(--text-ink-mute)", fontSize: 14, marginTop: 8, marginBottom: 24 }}>
@@ -151,7 +151,7 @@ export function SloganScreen({ onDone }: { onDone: () => void }) {
           left: `${(i * 131) % 100}%`, top: `${(i * 73) % 100}%`,
           width: 3, height: 3, borderRadius: "50%", background: "var(--text-on-dark)",
           opacity: .2 + (i % 4) * .15,
-          animation: `uply-flicker ${2 + (i % 4)}s ease-in-out infinite`,
+          animation: `rehearse-flicker ${2 + (i % 4)}s ease-in-out infinite`,
           animationDelay: `${i * .1}s`,
         }} />
       ))}
@@ -160,18 +160,18 @@ export function SloganScreen({ onDone }: { onDone: () => void }) {
         display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center",
         textAlign: "center", color: "var(--text-on-dark)",
       }}>
-        <div className="uply-fade-up" style={{ animationDelay: ".2s" }}>
-          <UplyMark size={48} dark />
+        <div className="rehearse-fade-up" style={{ animationDelay: ".2s" }}>
+          <RehearseMark size={48} dark />
         </div>
-        <div className="uply-serif uply-fade-up" style={{
+        <div className="rehearse-serif rehearse-fade-up" style={{
           fontSize: 34, fontWeight: 600, lineHeight: 1.2, marginTop: 30,
           animationDelay: ".6s", maxWidth: 340,
         }}>Your show is about to begin.</div>
-        <div className="uply-serif uply-fade-up" style={{
+        <div className="rehearse-serif rehearse-fade-up" style={{
           fontSize: 22, fontStyle: "italic", color: "var(--accent-lavender)",
           marginTop: 18, animationDelay: "1.4s", maxWidth: 320,
         }}>Every step shapes the you to come.</div>
-        <div className="uply-fade-up" style={{
+        <div className="rehearse-fade-up" style={{
           marginTop: 36, animationDelay: "2.2s",
           display: "flex", gap: 6, alignItems: "center",
           color: "var(--text-ink-mute)", fontSize: 12, letterSpacing: ".32em", fontWeight: 700,

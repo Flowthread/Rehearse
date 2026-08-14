@@ -113,7 +113,7 @@
 }
 ```
 
-具象 Avatar (Uply 吉祥物) 走 `/assets/illustrations/uply-mascot.svg`, 不加 blur.
+具象 Avatar (Rehearse 吉祥物) 走 `/assets/illustrations/rehearse-mascot.svg`, 不加 blur.
 
 ### 禁止
 - ❌ 生成具象人脸 / 五官清晰的肖像

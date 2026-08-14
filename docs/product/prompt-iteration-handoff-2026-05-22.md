@@ -1,4 +1,4 @@
-# Uply Prompt Iteration Handoff
+# Rehearse Prompt Iteration Handoff
 
 Date: 2026-05-22
 Branch: `page/home-mission-prd-align`
@@ -8,10 +8,10 @@ Use this handoff to start a new Codex session focused only on prompt, Realtime b
 ## Copy This Into The New Session
 
 ```text
-We are working in `/Users/yizhan/Documents/uply` on branch `page/home-mission-prd-align`.
+We are working in `/Users/yizhan/Documents/rehearse` on branch `page/home-mission-prd-align`.
 
 Goal for this session:
-Iterate and test Uply's onboarding and main practice prompts, especially Maya's persona, Realtime conversation behavior, finish conditions, transcript review output, and the mapping from onboarding profile to the first coffee chat practice.
+Iterate and test Rehearse's onboarding and main practice prompts, especially Maya's persona, Realtime conversation behavior, finish conditions, transcript review output, and the mapping from onboarding profile to the first coffee chat practice.
 
 Do not broaden into unrelated UI polish unless the prompt testing reveals a blocking issue. Keep PRD alignment in mind, but this session should be prompt-first.
 

@@ -6,8 +6,8 @@
 |---|---|---|
 | `theater-stage.svg` | 注册票根头图, 开幕场景 | 600×300 |
 | `silhouette-blur.svg` | 陌生人剪影 | 200×280 |
-| `uply-mascot.svg` | Uply 吉祥物 (大) | 200×200 |
-| `uply-mascot-sm.svg` | Uply 吉祥物 (小, 导航/徽章用) | 48×48 |
+| `rehearse-mascot.svg` | Rehearse 吉祥物 (大) | 200×200 |
+| `rehearse-mascot-sm.svg` | Rehearse 吉祥物 (小, 导航/徽章用) | 48×48 |
 
 > 当前状态: 占位条目, 实际 SVG 还未导入. 用到时先在 `/illustrations/` 下放文件, 再回来登记到表格.
 

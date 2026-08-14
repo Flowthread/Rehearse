@@ -7,7 +7,7 @@ import lessonP2 from "@/assets/lesson/p2.png";
 import lessonP3 from "@/assets/lesson/p3.png";
 import lessonP4 from "@/assets/lesson/p4.png";
 import lessonP5 from "@/assets/lesson/p5.png";
-import { TypingDots } from "@/components/ui/UplyUI";
+import { TypingDots } from "@/components/ui/RehearseUI";
 import {
   buildDefaultOnboardingProfile,
   buildFallbackReviewDraft,

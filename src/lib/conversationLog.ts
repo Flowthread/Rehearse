@@ -9,7 +9,7 @@ export interface ConversationTurn {
   ts: number;
 }
 
-const STORAGE_KEY = "uply.conversation";
+const STORAGE_KEY = "rehearse.conversation";
 
 function read(): ConversationTurn[] {
   if (typeof sessionStorage === "undefined") return [];

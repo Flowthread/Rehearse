@@ -35,7 +35,7 @@ function localRealtimeTokenApi(): Plugin {
   };
 
   return {
-    name: 'uply-local-realtime-token-api',
+    name: 'rehearse-local-realtime-token-api',
     apply: 'serve',
     configureServer(server) {
       server.middlewares.use(async (req, res, next) => {

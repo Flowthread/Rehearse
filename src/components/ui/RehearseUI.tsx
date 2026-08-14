@@ -1,5 +1,5 @@
 /**
- * Uply Onboarding — Shared UI primitives.
+ * Rehearse Onboarding — Shared UI primitives.
  *
  * All components are zero-dep. They expect `./styles.css` to be imported once
  * at the app root for keyframe animations.
@@ -7,9 +7,9 @@
 import { CSSProperties, useState } from "react";
 
 // ─────────────────────────────────────────────────────────────
-// Uply mark (smiley orb logo)
+// Rehearse mark (smiley orb logo)
 // ─────────────────────────────────────────────────────────────
-export function UplyMark({ size = 22, dark = false }: { size?: number; dark?: boolean }) {
+export function RehearseMark({ size = 22, dark = false }: { size?: number; dark?: boolean }) {
   const bg = dark ? "var(--accent-purple-mid)" : "var(--bg-lavender-soft)";
   const fg = dark ? "var(--bg-lavender-soft)" : "var(--accent-purple-mid)";
   return (
@@ -155,7 +155,7 @@ export function StageBackdrop({
           width: 2, height: 2, borderRadius: "50%",
           background: "rgba(255,255,255,.4)",
           opacity: .4 + (i % 3) * .15,
-          animation: `uply-float ${4 + (i % 5)}s ease-in-out infinite`,
+          animation: `rehearse-float ${4 + (i % 5)}s ease-in-out infinite`,
           animationDelay: `${i * .3}s`,
         }} />
       ))}
@@ -174,7 +174,7 @@ export function GlowFigure({
     <div style={{
       width: size, height: size * 1.3, position: "relative",
       display: "flex", alignItems: "center", justifyContent: "center",
-      animation: "uply-float 6s ease-in-out infinite",
+      animation: "rehearse-float 6s ease-in-out infinite",
     }}>
       <div style={{
         position: "absolute", inset: "-15%", borderRadius: "50%",
@@ -272,7 +272,7 @@ export function MicButton({
         <div key={i} style={{
           position: "absolute", width: size, height: size, borderRadius: "50%",
           border: "1.5px solid rgba(184,172,246,.5)",
-          animation: `uply-ripple 2.4s linear ${i * .8}s infinite`,
+          animation: `rehearse-ripple 2.4s linear ${i * .8}s infinite`,
         }} />
       ))}
       {!active && [1.4, 1.8, 2.2].map((s, i) => (
@@ -307,7 +307,7 @@ export function TypingDots({ color = "var(--accent-lavender)" }: { color?: strin
       {[0, 1, 2].map(i => (
         <span key={i} style={{
           width: 6, height: 6, borderRadius: "50%", background: color,
-          animation: `uply-typing 1.2s ease-in-out ${i * .18}s infinite`,
+          animation: `rehearse-typing 1.2s ease-in-out ${i * .18}s infinite`,
         }} />
       ))}
     </div>

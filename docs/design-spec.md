@@ -1,9 +1,9 @@
-# Uply Design System Spec
+# Rehearse Design System Spec
 
 权威来源:
 - `/Users/max/Downloads/Art style Guide.pdf` (官方视觉指南, 后文称 **AG**)
 - `.design/tokens.css`, `.design/components.md`, `.design/patterns.md`
-- 代码实测: `src/components/ui/UplyUI.tsx`, `src/pages/intro/`, `src/pages/act-i/`, `src/pages/interlude/`, `src/pages/epilogue/`
+- 代码实测: `src/components/ui/RehearseUI.tsx`, `src/pages/intro/`, `src/pages/act-i/`, `src/pages/interlude/`, `src/pages/epilogue/`
 
 后续模块 (真实挑战部分) 生成新页面时, 全部从本文件取物料.
 
@@ -137,7 +137,7 @@ mission 渐变: linear-gradient(160deg, #ece9ff 0%, #ffffff 55%)
 | 天数剩余 / Connect 按钮 | 12px | 600 | — |
 | 辅助引导 (Already an actor?) | 12px | 500 | — |
 | All 66 / See All / tap to start | 11px | 600 | — |
-| UPLY THEATER | 11px | 600 | letterSpacing: 0.14em |
+| REHEARSE THEATER | 11px | 600 | letterSpacing: 0.14em |
 | 表单标签 / Ticket 字段标题 | 11px | 500 | letterSpacing: 0.08–0.1em + uppercase |
 | Networking Goal | 11px | 500 | letterSpacing: 0.08em + uppercase |
 | Cast 成员名 | 10px | 500 | — |
@@ -205,7 +205,7 @@ mission 渐变: linear-gradient(160deg, #ece9ff 0%, #ffffff 55%)
 | Splash | 2200ms | — |
 
 **Keyframes** (`src/styles/handoff.css`):
-`uply-spotlight` · `uply-flicker` · `uply-float` (±8px y) · `uply-glow-pulse` · `uply-ripple` · `uply-typing` · `uply-fade-up` · `uply-fade` · `uply-spin` · `uply-stamp-in`.
+`rehearse-spotlight` · `rehearse-flicker` · `rehearse-float` (±8px y) · `rehearse-glow-pulse` · `rehearse-ripple` · `rehearse-typing` · `rehearse-fade-up` · `rehearse-fade` · `rehearse-spin` · `rehearse-stamp-in`.
 
 **禁止**: overshoot > 4px, 旋转/闪烁/抖动 (旋转仅限 analyzing 双环), 单步动画 > 600ms.
 
@@ -312,14 +312,14 @@ curtain-flood 30 | scene-cta 30 | debug 999
 ### 4.5 Avatar / 人物 (AG §1, §5.2)
 
 **模糊发光剪影** (默认): blur(2–3px) + radial glow, 无脸 / 浅色眼嘴.
-- `GlowFigure`: `src/components/ui/UplyUI.tsx:151`
+- `GlowFigure`: `src/components/ui/RehearseUI.tsx:151`
 - `SceneScreen.tsx:150` (SVG 内联剪影)
 
 **实色无脸轮廓**: 紫色头 (圆) + 躯干 (上圆下方), 软投影.
-- `SolidFigure`: `src/components/ui/UplyUI.tsx:191`
+- `SolidFigure`: `src/components/ui/RehearseUI.tsx:191`
 
-**Uply 吉祥物**: 紫色 orb + 笑眼弧嘴, 可 dark / light 两态.
-- `UplyMark`: `src/components/ui/UplyUI.tsx:12`
+**Rehearse 吉祥物**: 紫色 orb + 笑眼弧嘴, 可 dark / light 两态.
+- `RehearseMark`: `src/components/ui/RehearseUI.tsx:12`
 
 **真实角色**: PNG 实拍 (如 `ppl.png`) + `mix-blend-mode: multiply` + `opacity: 0.88`.
 
@@ -328,7 +328,7 @@ curtain-flood 30 | scene-cta 30 | debug 999
 ### 4.6 Iconography (AG §5.2)
 
 风格: **紫色填充圆润, 微笑表情, 无锐角, 配 radial glow aura**.
-PDF 示例: 紫色发光人形 (剪影) · 紫色 Uply 笑脸头像 · Uply 文字 logo · 紫粉渐变剧场舞台.
+PDF 示例: 紫色发光人形 (剪影) · 紫色 Rehearse 笑脸头像 · Rehearse 文字 logo · 紫粉渐变剧场舞台.
 
 实际项目使用: `lucide-react` (Coffee, Flame, Handshake, Home, MessageCircle, MessageSquare, NotebookTabs, Play, RotateCcw, Star, User, Mic, MicOff, Loader2).
 
@@ -359,17 +359,17 @@ PDF 示例: 紫色发光人形 (剪影) · 紫色 Uply 笑脸头像 · Uply 文�
 
 | Component | Path | Purpose | Used In |
 |---|---|---|---|
-| `UplyMark` | `components/ui/UplyUI.tsx:12` | SVG 笑脸 orb 品牌 logo, dark/light | AnalyzingScreen, SloganScreen |
-| `PrimaryBtn` | `components/ui/UplyUI.tsx:28` | 渐变胶囊主按钮 h=54, disabled/glow | ResultScreen, ReflectionScreen, GoalScreen |
-| `GhostBtn` | `components/ui/UplyUI.tsx:57` | 透明文字按钮 (lavender) | (未在主线使用) |
-| `Chip` | `components/ui/UplyUI.tsx:72` | 椭圆胶囊标签, dark/light + blur | StageScreen scene chip |
-| `ActLabel` | `components/ui/UplyUI.tsx:93` | 全大写 0.32em 眉签 | Analyzing / Result / Reflection / Goal |
-| `StageBackdrop` | `components/ui/UplyUI.tsx:107` | 暗紫径向渐变 + lit 聚光 + 14 漂浮粒子 | AnalyzingScreen |
-| `GlowFigure` | `components/ui/UplyUI.tsx:151` | 头+躯干模糊剪影 + uply-float | (未在主线使用) |
-| `SolidFigure` | `components/ui/UplyUI.tsx:191` | 实色无脸紫色轮廓 | StageScreen Maya 占位 |
-| `SpeechBubble` | `components/ui/UplyUI.tsx:221` | 白底 18 圆角 + 三角尾 | (未在主线使用; 实际气泡内联) |
-| `MicButton` | `components/ui/UplyUI.tsx:247` | 球状渐变麦 + ripple | StageScreen voice / user-speaking |
-| `TypingDots` | `components/ui/UplyUI.tsx:285` | 3 点呼吸 | ConversationScreen |
+| `RehearseMark` | `components/ui/RehearseUI.tsx:12` | SVG 笑脸 orb 品牌 logo, dark/light | AnalyzingScreen, SloganScreen |
+| `PrimaryBtn` | `components/ui/RehearseUI.tsx:28` | 渐变胶囊主按钮 h=54, disabled/glow | ResultScreen, ReflectionScreen, GoalScreen |
+| `GhostBtn` | `components/ui/RehearseUI.tsx:57` | 透明文字按钮 (lavender) | (未在主线使用) |
+| `Chip` | `components/ui/RehearseUI.tsx:72` | 椭圆胶囊标签, dark/light + blur | StageScreen scene chip |
+| `ActLabel` | `components/ui/RehearseUI.tsx:93` | 全大写 0.32em 眉签 | Analyzing / Result / Reflection / Goal |
+| `StageBackdrop` | `components/ui/RehearseUI.tsx:107` | 暗紫径向渐变 + lit 聚光 + 14 漂浮粒子 | AnalyzingScreen |
+| `GlowFigure` | `components/ui/RehearseUI.tsx:151` | 头+躯干模糊剪影 + rehearse-float | (未在主线使用) |
+| `SolidFigure` | `components/ui/RehearseUI.tsx:191` | 实色无脸紫色轮廓 | StageScreen Maya 占位 |
+| `SpeechBubble` | `components/ui/RehearseUI.tsx:221` | 白底 18 圆角 + 三角尾 | (未在主线使用; 实际气泡内联) |
+| `MicButton` | `components/ui/RehearseUI.tsx:247` | 球状渐变麦 + ripple | StageScreen voice / user-speaking |
+| `TypingDots` | `components/ui/RehearseUI.tsx:285` | 3 点呼吸 | ConversationScreen |
 | `SplashScreen` | `pages/intro/SplashScreen.tsx` | 2.2s logo overshoot | Intro 起点 |
 | `TicketScreen` | `pages/intro/TicketScreen.tsx` | 注册票根 (scallop mask + 撕裂虚线) | 注册 |
 | `LoginScreen` | `pages/intro/LoginScreen.tsx` | 登录票根 "Until We Meet Again" | 登录 |
@@ -385,7 +385,7 @@ PDF 示例: 紫色发光人形 (剪影) · 紫色 Uply 笑脸头像 · Uply 文�
 | `GoalScreen` | `pages/epilogue/Epilogue.tsx:51` | 4 选 1 目标卡 | Epilogue |
 | `SloganScreen` | `pages/epilogue/Epilogue.tsx:118` | 深夜星海谢幕 3.6s | Epilogue |
 | `HomeScreen` | `pages/epilogue/Epilogue.tsx:170` | 落地首页 | Epilogue 终点 |
-| `UplyOnboardingFlow` | `lib/UplyOnboardingFlow.tsx` | 8 步状态机 | App 装载 |
+| `RehearseOnboardingFlow` | `lib/RehearseOnboardingFlow.tsx` | 8 步状态机 | App 装载 |
 
 ---
 
@@ -400,11 +400,11 @@ PDF 示例: 紫色发光人形 (剪影) · 紫色 Uply 笑脸头像 · Uply 文�
 ### 6.2 Loading / 等待
 
 `AnalyzingScreen` (Interlude.tsx:87): 4 staged tick 每 900ms 推进, 总 4200ms.
-- 当前步: 16x16 圆 + 内点 `uply-flicker`
+- 当前步: 16x16 圆 + 内点 `rehearse-flicker`
 - 已完成: 紫填充 + 白勾 SVG
-- 中央: 200x200 双环 (外 8s spin, 内 12s reverse) + UplyMark + `uply-glow-pulse 2.4s`
+- 中央: 200x200 双环 (外 8s spin, 内 12s reverse) + RehearseMark + `rehearse-glow-pulse 2.4s`
 
-`TypingDots`: 3 个 6px 点, `uply-typing 1.2s` 错相 0.18s, 用于任意"等待回复".
+`TypingDots`: 3 个 6px 点, `rehearse-typing 1.2s` 错相 0.18s, 用于任意"等待回复".
 
 Voice 连接态: 14px 阴影白字 "Connecting…" / "Hold to talk" / "Listening… release to send".
 
@@ -413,7 +413,7 @@ Voice 连接态: 14px 阴影白字 "Connecting…" / "Hold to talk" / "Listening
 **文字输入** (Ticket / Login): 见 §4.4.
 
 **Voice push-to-talk** (`ActI.tsx:653`):
-- onPointerDown → `setHolding(true)` + 3 圈 `uply-ripple 1.6s`, 按钮 `scale(0.94)`
+- onPointerDown → `setHolding(true)` + 3 圈 `rehearse-ripple 1.6s`, 按钮 `scale(0.94)`
 - onPointerUp / onPointerCancel → `setHolding(false)` + `setAwaitingUser(true)`
 - 按钮 72x72, `linear-gradient(135deg, #9b93ef, #7c73e6)`, 阴影 `0 8px 24px rgba(107,99,212,0.4)`
 
@@ -438,7 +438,7 @@ Voice 连接态: 14px 阴影白字 "Connecting…" / "Hold to talk" / "Listening
 
 **场景模糊边** (`ActI.tsx:436`): 上/下/左/右 四道 `backdrop-filter: blur(6–8px)` + `mask-image: linear-gradient(... transparent)`, 制造中心聚焦.
 
-**Result cascade** (`Interlude.tsx:174`): 三段卡片在 200/500/900ms 依次 `uply-fade-up`.
+**Result cascade** (`Interlude.tsx:174`): 三段卡片在 200/500/900ms 依次 `rehearse-fade-up`.
 
 **Slogan 三段** (`Epilogue.tsx:142`): logo .2s → 主句 .6s → 副句 1.4s → "END OF PROLOGUE" 2.2s, 3.6s 后 onDone.
 
@@ -451,7 +451,7 @@ Voice 连接态: 14px 阴影白字 "Connecting…" / "Hold to talk" / "Listening
 | 紫色天鹅绒幕布 | `CurtainScreen.tsx:127` | `linear-gradient(90deg, #2a1260, #4a2f96, #6b50c0)` + `inset -24px 0 48px rgba(0,0,0,0.5)` + 6 道暗色竖纹 + 顶部 valance |
 | Footlight 排灯 | `CurtainScreen.tsx:178` | 4 颗 10x10 圆点 `radial-gradient(#fff7d0, #f5c842, #e8a820)` + `box-shadow: 0 0 18px 10px rgba(255,200,60,0.45)` |
 | Spotlight 三道光 | `StageBackdrop` (lit) | 两侧 `width:160 height:520 rotate(±12deg)` + 中央 `radial-gradient(50% 50% at 50% 0%, rgba(255,247,214,.22))` + `mix-blend-mode: screen` |
-| 漂浮粒子 | `StageBackdrop`, `SloganScreen` | 14–24 颗 2–3px 白色圆点 + `uply-float`/`uply-flicker` 错相 0.1–0.3s |
+| 漂浮粒子 | `StageBackdrop`, `SloganScreen` | 14–24 颗 2–3px 白色圆点 + `rehearse-float`/`rehearse-flicker` 错相 0.1–0.3s |
 | 票根 scallop edge | `TicketScreen.tsx:13` | 上下半圆咬痕 `WebKitMaskImage: radial-gradient(circle, transparent 6px, black 6px)` 重复 20px |
 | 票根撕裂虚线 | `TicketScreen.tsx:123` | `borderTop: 2px dashed rgba(107,99,212,0.2)` + 两侧 20x20 `#f0ede9` 半圆缺口 |
 | 任务清单 chip | `ActI.tsx:533` | 圆角 10 + blur, 当前 `rgba(107,99,212,0.45)` 紫底白字, 已完成: 删除线 |
@@ -462,7 +462,7 @@ Voice 连接态: 14px 阴影白字 "Connecting…" / "Hold to talk" / "Listening
 | Slogan 夜空 | `Epilogue.tsx:118` | `#0a0726` 底 + 中心 lavender radial + 24 颗 flicker 星 + 横线包夹 "END OF PROLOGUE" |
 | 派对场地 | `ActI.tsx:840` | 渐变天空 + Science Building + 彩色三角旗 bunting + 植物 + 餐桌 + skewX(-12deg) 木地板 |
 | 学校走廊 | `SceneScreen.tsx:60` | 天花板荧光灯条 + 7 lockers + 拼花地板 + 右侧饮料台 |
-| 眉签 (ActLabel) | `UplyUI.tsx:93` | 12px / letterSpacing 0.32em / uppercase / 700 |
+| 眉签 (ActLabel) | `RehearseUI.tsx:93` | 12px / letterSpacing 0.32em / uppercase / 700 |
 | Hint banner | `ActI.tsx:734` | 白半透明 + blur(10px) + 💡 + 紫色 `HINT · ` 前缀 |
 | 紫色发光剪影 (AG icon set) | `SceneScreen.tsx:150`, `GlowFigure` | SVG `filter: blur(2-3px)` + radial aura, 头椭圆 + 身躯路径 |
 
@@ -513,7 +513,7 @@ EPILOGUE    GoalScreen → SloganScreen → HomeScreen
 8. **viewport ≤ 414px**, 移动优先.
 9. **z-index 不超 30** (debug 工具除外).
 10. **字重只用 500 和 600**, 字号 10–26px.
-11. **优先复用 `UplyUI.tsx` primitives**, 不另起内联气泡 / 按钮样式.
+11. **优先复用 `RehearseUI.tsx` primitives**, 不另起内联气泡 / 按钮样式.
 12. **单步动画 ≤ 600ms**, 仅 curtain 等场景级动画例外.
 
 ---
@@ -526,6 +526,6 @@ EPILOGUE    GoalScreen → SloganScreen → HomeScreen
 - 三层对话框 → 本文档 §4.2
 - 按钮规范 → 本文档 §4.1
 - 复用组件 → 本文档 §5 (优先用 `PrimaryBtn`, `Chip`, `ActLabel`, `TypingDots`, `SolidFigure`, `MicButton`)
-- 动画 keyframes → `src/styles/handoff.css` 中 10 个 `uply-*`
+- 动画 keyframes → `src/styles/handoff.css` 中 10 个 `rehearse-*`
 - Page 骨架 → 本文档 §4.7
 - 隐喻词 / 文案语气 → 本文档 §8

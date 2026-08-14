@@ -18,7 +18,7 @@ import {
   type CourseProgress,
   type IntroMemory,
 } from "@/lib/selfIntroCourse";
-import { PrimaryBtn } from "@/components/ui/UplyUI";
+import { PrimaryBtn } from "@/components/ui/RehearseUI";
 import map0 from "@/assets/Map/Map0.png";
 import map1 from "@/assets/Map/Map 1.png";
 import map2 from "@/assets/Map/Map 2.png";

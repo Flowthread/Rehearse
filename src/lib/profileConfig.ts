@@ -7,7 +7,7 @@ export const PROFILE_CONSTANTS = {
   profileStats: ["10 days", "Sapphire", "14,000", "95min"] as const,
 } as const;
 
-const USER_NAME_STORAGE_KEY = "uply.userName";
+const USER_NAME_STORAGE_KEY = "rehearse.userName";
 
 export function normalizeUserName(input: string): string {
   const trimmed = input.trim();

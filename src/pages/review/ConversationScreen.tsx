@@ -677,7 +677,7 @@ export function ConversationScreen({ index, onBack, customConversation = null, o
               background: "white",
               padding: "18px 16px 14px",
               boxShadow: "0 18px 34px rgba(8,4,40,0.35)",
-              animation: "uply-fade-up .24s ease",
+              animation: "rehearse-fade-up .24s ease",
             }}
           >
             <div
@@ -777,7 +777,7 @@ export function ConversationScreen({ index, onBack, customConversation = null, o
             alignItems: "center",
             gap: 10,
             boxShadow: "0 12px 28px rgba(8,4,40,0.35)",
-            animation: "uply-fade-up .2s ease",
+            animation: "rehearse-fade-up .2s ease",
           }}
         >
           <div

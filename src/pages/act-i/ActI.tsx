@@ -1,5 +1,5 @@
 /**
- * Uply Onboarding — ACT I screens
+ * Rehearse Onboarding — ACT I screens
  *
  * Flow:
  *   curtain → StageScreen (after-party encounter)
@@ -13,7 +13,7 @@ import { Mic } from "lucide-react";
 import {
   SolidFigure, Chip, PrimaryBtn,
   MicButton, TypingDots,
-} from "@/components/ui/UplyUI";
+} from "@/components/ui/RehearseUI";
 import { useRealtime } from "@/lib/useRealtime";
 import { logTurn } from "@/lib/conversationLog";
 import sceneBg from "@/assets/after-party/scene-bg-v2.jpg";
@@ -40,7 +40,7 @@ export function StageScreen({ onMicTap }: { onMicTap: () => void }) {
       </div>
 
       {/* Task chip top-left */}
-      <div className="uply-fade-up" style={{ position: "absolute", top: 104, left: 14, zIndex: 6 }}>
+      <div className="rehearse-fade-up" style={{ position: "absolute", top: 104, left: 14, zIndex: 6 }}>
         <button onClick={() => setTaskChecked(v => !v)} style={{
           display: "inline-flex", alignItems: "center", gap: 8,
           padding: "8px 14px 8px 10px", borderRadius: 9999,
@@ -62,7 +62,7 @@ export function StageScreen({ onMicTap }: { onMicTap: () => void }) {
       </div>
 
       {/* NPC speech bubble */}
-      <div className="uply-fade-up" style={{ position: "absolute", top: 184, left: 20, zIndex: 6, maxWidth: 240, animationDelay: ".4s" }}>
+      <div className="rehearse-fade-up" style={{ position: "absolute", top: 184, left: 20, zIndex: 6, maxWidth: 240, animationDelay: ".4s" }}>
         <div style={{
           background: "rgba(255,255,255,.96)", color: "var(--text-ink)",
           padding: "14px 18px", borderRadius: "20px 20px 20px 4px",
@@ -73,14 +73,14 @@ export function StageScreen({ onMicTap }: { onMicTap: () => void }) {
 
       {/* The solid figure (centered) */}
       <div style={{ position: "absolute", top: "40%", left: "50%", transform: "translateX(-50%)", zIndex: 5 }}>
-        <div className="uply-fade" style={{ animationDelay: ".2s" }}>
+        <div className="rehearse-fade" style={{ animationDelay: ".2s" }}>
           <SolidFigure size={180} />
         </div>
       </div>
 
       {/* Bio card under figure */}
       <div style={{ position: "absolute", left: "50%", transform: "translateX(-50%)", top: "70%", zIndex: 6 }}>
-        <div className="uply-fade" style={{ animationDelay: ".6s" }}>
+        <div className="rehearse-fade" style={{ animationDelay: ".6s" }}>
           <div style={{
             background: "rgba(255,255,255,.88)", backdropFilter: "blur(12px)",
             borderRadius: 14, padding: "10px 18px",
@@ -96,12 +96,12 @@ export function StageScreen({ onMicTap }: { onMicTap: () => void }) {
 
       {/* Mic + prompt */}
       <div style={{ position: "absolute", bottom: 50, left: 0, right: 0, zIndex: 8, display: "flex", flexDirection: "column", alignItems: "center", gap: 14 }}>
-        <div className="uply-fade-up" style={{
+        <div className="rehearse-fade-up" style={{
           fontSize: 14, color: "rgba(255,255,255,.92)",
           textShadow: "0 1px 6px rgba(8,4,40,.5), 0 0 14px rgba(8,4,40,.3)",
           fontWeight: 600, animationDelay: "1s",
         }}>Want to say hi first?</div>
-        <button onClick={onMicTap} className="uply-fade-up" style={{
+        <button onClick={onMicTap} className="rehearse-fade-up" style={{
           width: 68, height: 68, borderRadius: "50%",
           background: "rgba(255,255,255,.55)", backdropFilter: "blur(14px)",
           border: "1.5px solid rgba(255,255,255,.7)",
@@ -554,7 +554,7 @@ export function ConversationScreen({
             display: "flex", alignItems: "center", justifyContent: "center",
             padding: "0 22px",
           }}>
-            <div className="uply-fade-up" style={{
+            <div className="rehearse-fade-up" style={{
               width: 310, maxWidth: "100%",
               background: "linear-gradient(160deg, #ece9ff 0%, #ffffff 55%)",
               borderRadius: 24,
@@ -675,7 +675,7 @@ export function ConversationScreen({
             {/* Maya bubble — centered, frosted, translucent border. Lingers until
                 her next reply (set in useRealtime), so it coexists with the user's. */}
             {rt.transcript && (
-              <div className="uply-fade-up" style={{
+              <div className="rehearse-fade-up" style={{
                 position: "absolute", top: "calc(15% + 10px)", left: 0, right: 0, zIndex: 7,
                 display: "flex", justifyContent: "center", padding: "0 24px",
               }}>
@@ -693,7 +693,7 @@ export function ConversationScreen({
 
             {/* User bubble — same frosted style, tail on the bottom-right. */}
             {(holding || awaitingUser || userText) && (
-              <div className="uply-fade-up" style={{
+              <div className="rehearse-fade-up" style={{
                 position: "absolute", bottom: 150, left: 0, right: 0, zIndex: 8,
                 display: "flex", justifyContent: "center", padding: "0 24px",
               }}>
@@ -762,7 +762,7 @@ export function ConversationScreen({
                     <div key={i} style={{
                       position: "absolute", width: 72, height: 72, borderRadius: "50%",
                       background: "rgba(107,99,212,0.35)", pointerEvents: "none",
-                      animation: `uply-ripple 1.6s ease-out ${i * 0.52}s infinite`,
+                      animation: `rehearse-ripple 1.6s ease-out ${i * 0.52}s infinite`,
                     }} />
                   ))}
                   <div style={{
@@ -784,7 +784,7 @@ export function ConversationScreen({
         {/* NPC bubble — 类型 B-NPC: 白底 + 紫色边框, 屏幕中部偏左 (贴近人物).
             互斥: 只在 npc/choosing/ending 阶段显示, user-speaking 时不显示. */}
         {(phase === "npc-typing" || phase === "npc-speaking" || phase === "choosing" || phase === "ending-npc-typing" || phase === "ending") && latestNpc && (
-          <div className="uply-fade-up" key={latestNpc.text} style={{
+          <div className="rehearse-fade-up" key={latestNpc.text} style={{
             position: "absolute", top: "33%", left: 18, right: 70,
             display: "flex", justifyContent: "flex-start", zIndex: 7,
           }}>
@@ -802,19 +802,19 @@ export function ConversationScreen({
 
         {/* Countdown — quick "she'll speak in Ns" indicator */}
         {phase === "countdown" && (
-          <div className="uply-fade" style={{
+          <div className="rehearse-fade" style={{
             position: "absolute", top: "22%", left: 0, right: 0,
             textAlign: "center", color: "var(--text-on-dark)", zIndex: 7,
             textShadow: "0 1px 4px rgba(0,0,0,0.6)",
           }}>
             <div style={{ fontSize: 13, opacity: .85 }}>She'll speak in</div>
-            <div className="uply-serif" style={{ fontSize: 36, fontWeight: 700, marginTop: 4 }}>{Math.max(0, countdown)}s</div>
+            <div className="rehearse-serif" style={{ fontSize: 36, fontWeight: 700, marginTop: 4 }}>{Math.max(0, countdown)}s</div>
           </div>
         )}
 
         {/* Hint banner */}
         {showHint && current?.hint && phase === "choosing" && (
-          <div className="uply-fade-up" style={{
+          <div className="rehearse-fade-up" style={{
             position: "absolute", bottom: 240, left: 18, right: 18, zIndex: 9,
             background: "rgba(255,255,255,0.92)", backdropFilter: "blur(10px)",
             borderRadius: 14, padding: "10px 14px",
@@ -830,7 +830,7 @@ export function ConversationScreen({
         {/* User bubble — 类型 B-用户: 白底 + 浅黄边框, 屏幕底部偏右.
             互斥: 只在 user-speaking 阶段显示 (NPC 气泡此时不显示). */}
         {phase === "user-speaking" && latestMe && (
-          <div className="uply-fade-up" style={{
+          <div className="rehearse-fade-up" style={{
             position: "absolute", bottom: 130, left: 70, right: 18, zIndex: 8,
             display: "flex", justifyContent: "flex-end",
           }}>
@@ -846,7 +846,7 @@ export function ConversationScreen({
 
         {/* Choices (bottom) */}
         {phase === "choosing" && current && (
-          <div className="uply-fade-up" style={{
+          <div className="rehearse-fade-up" style={{
             position: "absolute", bottom: 20, left: 14, right: 14, zIndex: 10,
             display: "flex", flexDirection: "column", gap: 8,
           }}>
@@ -872,7 +872,7 @@ export function ConversationScreen({
 
         {/* Mic indicator while user "speaking" */}
         {phase === "user-speaking" && (
-          <div className="uply-fade" style={{
+          <div className="rehearse-fade" style={{
             position: "absolute", bottom: 30, left: 0, right: 0,
             display: "flex", justifyContent: "center", zIndex: 9,
           }}>
@@ -887,7 +887,7 @@ export function ConversationScreen({
             display: "flex", alignItems: "center", justifyContent: "center",
             padding: "0 22px",
           }}>
-            <div className="uply-fade-up" style={{
+            <div className="rehearse-fade-up" style={{
               width: "100%",
               background: "linear-gradient(180deg, var(--bg-lavender-soft) 0%, #FFFFFF 60%)",
               borderRadius: 22,
@@ -898,7 +898,7 @@ export function ConversationScreen({
               <div style={{ fontSize: "var(--fs-micro)", fontWeight: 800, letterSpacing: ".22em", color: "var(--accent-purple-mid)", marginTop: 8 }}>
                 MISSION COMPLETE
               </div>
-              <div className="uply-serif" style={{ fontSize: 22, fontWeight: 700, color: "var(--text-ink)", lineHeight: 1.2, marginTop: 6 }}>
+              <div className="rehearse-serif" style={{ fontSize: 22, fontWeight: 700, color: "var(--text-ink)", lineHeight: 1.2, marginTop: 6 }}>
                 Connected with {MAYA_NAME}
               </div>
               <button onClick={onComplete} style={{

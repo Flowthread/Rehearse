@@ -36,7 +36,7 @@ const [sessionResult, setSessionResult] = useState<PracticeSessionResult | null>
 **注意**: `userName` / `goalId` / `bucket` 三个 setter 写入后, getter 被解构为空 (`const [, setX]`), **下游消费不到**. 等同于"采集后丢弃".
 
 实际跨场景持久化只有两处:
-1. `sessionStorage["uply.conversation"]` (来自 `conversationLog.ts`) — 仅 Maya 对话 transcript
+1. `sessionStorage["rehearse.conversation"]` (来自 `conversationLog.ts`) — 仅 Maya 对话 transcript
 2. `App.tsx:86` 的 `sessionResult` — practice 完成后存 React state, 喂给 `ReviewPage`
 
 ### 1.3 跳转逻辑
@@ -115,7 +115,7 @@ interface OnboardingCapturedState {
                                        // ResultScreen 直接收 prop, 不来自用户选择
                                        // ArchetypeId = "quiet-observer" | "active-connector" |
                                        //   "sincere-speaker" | "relationship-builder" | "confident-influencer"
-  mayaTranscript: ConversationTurn[];  // sessionStorage["uply.conversation"]
+  mayaTranscript: ConversationTurn[];  // sessionStorage["rehearse.conversation"]
 }
 ```
 

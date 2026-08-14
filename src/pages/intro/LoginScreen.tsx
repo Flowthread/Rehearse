@@ -2,7 +2,7 @@ import { useState } from "react";
 import { motion } from "motion/react";
 import bgTexture from "@/assets/imports/___-1.jpg";
 import theaterBg from "@/assets/imports/theater.jpg";
-import uplyIcon from "@/assets/imports/logo3-1.png";
+import rehearseIcon from "@/assets/imports/logo3-1.png";
 import { normalizeUserName } from "@/lib/profileConfig";
 
 interface Props {
@@ -97,9 +97,9 @@ export function LoginScreen({ onBack, onLogin }: Props) {
                   }}
                 >
                   <div className="flex items-center gap-2 mb-2">
-                    <img src={uplyIcon} alt="" aria-hidden style={{ height: 22, width: "auto" }} />
+                    <img src={rehearseIcon} alt="" aria-hidden style={{ height: 22, width: "auto" }} />
                     <span style={{ fontFamily: "'Nunito', sans-serif", fontSize: "11px", color: "rgba(255,255,255,0.65)", letterSpacing: "0.14em", fontWeight: 600 }}>
-                      UPLY THEATER
+                      REHEARSE THEATER
                     </span>
                   </div>
                   <div style={{ fontFamily: "'Nunito', sans-serif", fontSize: "12px", fontWeight: 500, color: "rgba(255,255,255,0.72)", letterSpacing: "0.18em", textTransform: "uppercase", marginBottom: 3 }}>

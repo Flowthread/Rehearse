@@ -1,15 +1,15 @@
-# Uply Onboarding — Modular Drop-in
+# Rehearse Onboarding — Modular Drop-in
 
-Drop this folder anywhere in your `src/` (e.g. `src/uply/`) and import the
-screens individually, or use the wrapper `<UplyOnboardingFlow/>` to get
+Drop this folder anywhere in your `src/` (e.g. `src/rehearse/`) and import the
+screens individually, or use the wrapper `<RehearseOnboardingFlow/>` to get
 the full ACT I → INTERLUDE → EPILOGUE pipeline.
 
 ## Files
 
 ```
-uply/
+rehearse/
 ├─ styles.css          ← keyframes + font import + color tokens (import once)
-├─ UplyUI.tsx          ← shared primitives (buttons, chips, figures, mic, etc.)
+├─ RehearseUI.tsx          ← shared primitives (buttons, chips, figures, mic, etc.)
 ├─ ActI.tsx            ← StageScreen, ConversationScreen, LinkedInScreen
 ├─ Interlude.tsx       ← AnalyzingScreen, ResultScreen, ReflectionScreen
 ├─ Epilogue.tsx        ← GoalScreen, SloganScreen, HomeScreen
@@ -22,12 +22,12 @@ Zero dependencies beyond React. No Tailwind, no framer-motion, no SVG asset file
 
 ```tsx
 // src/main.tsx (or wherever your CSS lives)
-import "./uply/styles.css";
+import "./rehearse/styles.css";
 
 // In your App, after the CurtainScreen finishes:
-import UplyOnboardingFlow from "./uply/OnboardingFlow";
+import RehearseOnboardingFlow from "./rehearse/OnboardingFlow";
 
-<UplyOnboardingFlow
+<RehearseOnboardingFlow
   user={{ name: registeredName }}
   resolveArchetype={() => computeArchetype(conversationAnswers)}
   onFinish={({ goalId, bucket, archetype }) => {
@@ -43,9 +43,9 @@ If you want to integrate piece-by-piece (recommended when slotting into
 your existing animated wrapper), import the screens directly:
 
 ```tsx
-import { StageScreen, ConversationScreen, LinkedInScreen } from "./uply/ActI";
-import { AnalyzingScreen, ResultScreen, ReflectionScreen } from "./uply/Interlude";
-import { GoalScreen, SloganScreen, HomeScreen } from "./uply/Epilogue";
+import { StageScreen, ConversationScreen, LinkedInScreen } from "./rehearse/ActI";
+import { AnalyzingScreen, ResultScreen, ReflectionScreen } from "./rehearse/Interlude";
+import { GoalScreen, SloganScreen, HomeScreen } from "./rehearse/Epilogue";
 ```
 
 Every screen renders inside an `position:absolute; inset:0` container,
@@ -119,11 +119,11 @@ HomeScreen
 
 ## Animations
 
-All keyframes are prefixed `uply-*` so they won't collide with yours:
-- `uply-fade-up`, `uply-fade` (entry transitions; bound as `.uply-fade-up`
-  and `.uply-fade` utility classes)
-- `uply-float`, `uply-flicker`, `uply-typing`, `uply-ripple`,
-  `uply-glow-pulse`, `uply-spin`, `uply-stamp-in`, `uply-spotlight` (used
+All keyframes are prefixed `rehearse-*` so they won't collide with yours:
+- `rehearse-fade-up`, `rehearse-fade` (entry transitions; bound as `.rehearse-fade-up`
+  and `.rehearse-fade` utility classes)
+- `rehearse-float`, `rehearse-flicker`, `rehearse-typing`, `rehearse-ripple`,
+  `rehearse-glow-pulse`, `rehearse-spin`, `rehearse-stamp-in`, `rehearse-spotlight` (used
   inline on individual elements via the `animation` style)
 
 If your bundler or CSP blocks `@import` of Google Fonts, comment out the
@@ -135,7 +135,7 @@ If your bundler or CSP blocks `@import` of Google Fonts, comment out the
   tap-to-pick branching tree, not a speech recognizer. Wire it to your
   actual ASR/STT layer by replacing the `pickChoice` handler.
 - **Archetype is not auto-computed** — pass `resolveArchetype` to
-  `UplyOnboardingFlow` (or `archetypeId` directly to `ResultScreen`). The
+  `RehearseOnboardingFlow` (or `archetypeId` directly to `ResultScreen`). The
   default is `"quiet-observer"`.
 - **Auth screens (register / login / ticket / curtain)** are NOT in this
   bundle — you said you already have those.

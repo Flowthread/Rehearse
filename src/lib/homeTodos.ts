@@ -4,11 +4,11 @@ export const DEFAULT_HOME_TODOS = [
   "Draft a 3-line thank-you note for a mentor",
 ] as const;
 
-export const HOME_TODO_STORAGE_KEY = "uply.review.todos";
+export const HOME_TODO_STORAGE_KEY = "rehearse.review.todos";
 
 export function resetHomeTodos(): void {
   if (typeof window === "undefined") return;
   const todos = [...DEFAULT_HOME_TODOS];
   window.localStorage.setItem(HOME_TODO_STORAGE_KEY, JSON.stringify(todos));
-  window.dispatchEvent(new CustomEvent("uply:todos-updated", { detail: todos }));
+  window.dispatchEvent(new CustomEvent("rehearse:todos-updated", { detail: todos }));
 }

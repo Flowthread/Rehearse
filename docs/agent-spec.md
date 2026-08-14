@@ -224,7 +224,7 @@ export interface ConversationTurn {
   ts: number;          // Date.now()
 }
 
-// sessionStorage key: "uply.conversation"
+// sessionStorage key: "rehearse.conversation"
 // 持久化: 仅 tab 生命周期, 关闭即清
 // 去重: 连续相同 role+text 跳过 (避免 delta/completed 双写)
 
@@ -413,7 +413,7 @@ error                                        // { error: { code, message } }
 
 唯一的"事件流"是 `onEvent` 回调将 OpenAI Realtime 原始事件转给消费者; 消费者 (`ActI.tsx:274`) 用来驱动 UI, 而非送往分析后端.
 
-`sessionStorage["uply.conversation"]` 是仅有的客户端持久化, 仅供未来 archetype 分析消费.
+`sessionStorage["rehearse.conversation"]` 是仅有的客户端持久化, 仅供未来 archetype 分析消费.
 
 ---
 

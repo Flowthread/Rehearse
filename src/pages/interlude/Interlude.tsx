@@ -1,5 +1,5 @@
 /**
- * Uply Onboarding — INTERLUDE screens
+ * Rehearse Onboarding — INTERLUDE screens
  *
  * Flow:
  *   LinkedInScreen → AnalyzingScreen     (loading)
@@ -9,7 +9,7 @@
  * Customize ARCHETYPES + bucket feedback at the top of this file.
  */
 import { useEffect, useState } from "react";
-import { StageBackdrop, ActLabel, PrimaryBtn, UplyMark } from "@/components/ui/UplyUI";
+import { StageBackdrop, ActLabel, PrimaryBtn, RehearseMark } from "@/components/ui/RehearseUI";
 
 // ─────────────────────────────────────────────────────────────
 // Tunables — swap copy to fit your final taxonomy
@@ -106,14 +106,14 @@ export function AnalyzingScreen({ onDone }: { onDone: () => void }) {
           padding: "40px 30px",
         }}>
           <ActLabel color="var(--accent-lavender)">INTERLUDE</ActLabel>
-          <div className="uply-serif" style={{
+          <div className="rehearse-serif" style={{
             color: "var(--bg-lavender-soft)", fontSize: 30, fontWeight: 600, lineHeight: 1.2,
             textAlign: "center", marginTop: 14, maxWidth: 320,
           }}>Reviewing the tape...</div>
 
           <div style={{ position: "relative", width: 200, height: 200, marginTop: 40 }}>
             <div style={{ position: "absolute", inset: 0, borderRadius: "50%",
-              border: "1px solid rgba(184,172,246,.25)", animation: "uply-spin 8s linear infinite" }}>
+              border: "1px solid rgba(184,172,246,.25)", animation: "rehearse-spin 8s linear infinite" }}>
               {[0, 90, 180, 270].map(a => (
                 <div key={a} style={{
                   position: "absolute", top: "50%", left: "50%",
@@ -126,15 +126,15 @@ export function AnalyzingScreen({ onDone }: { onDone: () => void }) {
             </div>
             <div style={{ position: "absolute", inset: "8%", borderRadius: "50%",
               border: "1px dashed rgba(184,172,246,.4)",
-              animation: "uply-spin 12s linear infinite reverse" }} />
+              animation: "rehearse-spin 12s linear infinite reverse" }} />
             <div style={{
               position: "absolute", inset: "18%", borderRadius: "50%",
               background: "radial-gradient(circle at 30% 30%, var(--accent-purple-soft), var(--accent-purple-mid))",
               boxShadow: "0 0 40px rgba(184,172,246,.6)",
               display: "flex", alignItems: "center", justifyContent: "center",
-              animation: "uply-glow-pulse 2.4s ease-in-out infinite",
+              animation: "rehearse-glow-pulse 2.4s ease-in-out infinite",
             }}>
-              <UplyMark size={48} />
+              <RehearseMark size={48} />
             </div>
           </div>
 
@@ -151,7 +151,7 @@ export function AnalyzingScreen({ onDone }: { onDone: () => void }) {
                   display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0,
                 }}>
                   {i < step && <svg width="9" height="9" viewBox="0 0 14 14"><path d="M2 7 L6 11 L12 3" stroke="var(--text-on-dark)" strokeWidth="2.6" fill="none" strokeLinecap="round" strokeLinejoin="round" /></svg>}
-                  {i === step && <div style={{ width: 6, height: 6, borderRadius: "50%", background: "var(--accent-lavender)", animation: "uply-flicker .8s ease-in-out infinite" }} />}
+                  {i === step && <div style={{ width: 6, height: 6, borderRadius: "50%", background: "var(--accent-lavender)", animation: "rehearse-flicker .8s ease-in-out infinite" }} />}
                 </div>
                 <div style={{ color: i <= step ? "var(--bg-lavender-soft)" : "#5d567f", fontSize: 14, fontWeight: 500 }}>{s}</div>
               </div>
@@ -182,10 +182,10 @@ export function ResultScreen({
       background: "linear-gradient(180deg, #f6f2e9 0%, #ebe5d7 100%)",
       padding: "70px 22px 32px",
     }}>
-      <div className="uply-fade-up" style={{ textAlign: "center", marginBottom: 18 }}>
+      <div className="rehearse-fade-up" style={{ textAlign: "center", marginBottom: 18 }}>
         <ActLabel>YOUR STAGE ROLE</ActLabel>
         <div style={{ fontSize: 48, marginTop: 6 }}>{A.emoji}</div>
-        <div className="uply-serif" style={{ fontSize: 34, fontWeight: 700, color: "var(--text-ink)", lineHeight: 1.05, marginTop: 4 }}>
+        <div className="rehearse-serif" style={{ fontSize: 34, fontWeight: 700, color: "var(--text-ink)", lineHeight: 1.05, marginTop: 4 }}>
           {A.name}
         </div>
         <div style={{ fontSize: 14, color: "#5d567f", fontStyle: "italic", marginTop: 8, padding: "0 20px" }}>
@@ -194,7 +194,7 @@ export function ResultScreen({
       </div>
 
       {revealed >= 1 && (
-        <div className="uply-fade-up" style={{
+        <div className="rehearse-fade-up" style={{
           background: "var(--bg-cream)", borderRadius: 18, padding: "16px 18px",
           boxShadow: "0 8px 24px rgba(8,4,40,.08)", marginBottom: 12,
         }}>
@@ -203,7 +203,7 @@ export function ResultScreen({
       )}
 
       {revealed >= 2 && (
-        <div className="uply-fade-up" style={{
+        <div className="rehearse-fade-up" style={{
           background: "var(--bg-cream)", borderRadius: 18, padding: "16px 18px", marginBottom: 18,
           boxShadow: "0 8px 24px rgba(8,4,40,.08)",
         }}>
@@ -223,7 +223,7 @@ export function ResultScreen({
       )}
 
       {revealed >= 3 && (
-        <div className="uply-fade-up">
+        <div className="rehearse-fade-up">
           <PrimaryBtn onClick={onContinue} glow={false}>This feels right</PrimaryBtn>
         </div>
       )}
@@ -260,7 +260,7 @@ export function ReflectionScreen({
       display: "flex", flexDirection: "column",
     }}>
       {/* <ActLabel color="var(--text-ink-mute)">DIRECTOR'S NOTE</ActLabel> */}
-      <div className="uply-serif" style={{ color: "var(--text-ink)", fontSize: 28, fontWeight: 500, lineHeight: 1.2, marginTop: 10 }}>
+      <div className="rehearse-serif" style={{ color: "var(--text-ink)", fontSize: 28, fontWeight: 500, lineHeight: 1.2, marginTop: 10 }}>
         Does this reflect how you actually show up?
       </div>
       <div style={{ color: "var(--text-ink-mute)", fontSize: 14, marginTop: 8 }}>
@@ -270,8 +270,8 @@ export function ReflectionScreen({
       <div style={{ marginTop: 36 }}>
         {/* No / Yes! end labels (handwritten-ish) */}
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", padding: "0 2px", marginBottom: 6 }}>
-          <span className="uply-serif" style={{ fontSize: 26, fontWeight: 700, fontStyle: "italic", color: "var(--accent-purple-mid)" }}>No</span>
-          <span className="uply-serif" style={{ fontSize: 26, fontWeight: 700, fontStyle: "italic", color: "var(--accent-purple-mid)" }}>Yes!</span>
+          <span className="rehearse-serif" style={{ fontSize: 26, fontWeight: 700, fontStyle: "italic", color: "var(--accent-purple-mid)" }}>No</span>
+          <span className="rehearse-serif" style={{ fontSize: 26, fontWeight: 700, fontStyle: "italic", color: "var(--accent-purple-mid)" }}>Yes!</span>
         </div>
 
         {/* track + selected marker */}
@@ -310,13 +310,13 @@ export function ReflectionScreen({
       </div>
 
       {selected !== null && (
-        <div className="uply-fade-up" style={{
+        <div className="rehearse-fade-up" style={{
           marginTop: 24, padding: "18px 18px",
           background: "var(--bg-cream)",
           borderRadius: 18, color: "var(--text-ink)",
           boxShadow: "0 8px 24px rgba(8,4,40,.08)",
         }}>
-          <div className="uply-serif" style={{ fontSize: 19, fontWeight: 400, lineHeight: 1.3 }}>
+          <div className="rehearse-serif" style={{ fontSize: 19, fontWeight: 400, lineHeight: 1.3 }}>
             {feedback[selected]}
           </div>
         </div>

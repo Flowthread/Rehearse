@@ -157,7 +157,7 @@
   display: flex;
   justify-content: center;
   padding: 0 var(--sp-5);
-  animation: uply-fade-up 260ms ease-out both;
+  animation: rehearse-fade-up 260ms ease-out both;
 }
 
 .assistantBubbleWrap {
@@ -205,7 +205,7 @@
   box-shadow: 0 12px 32px color-mix(in srgb, var(--bg-deep-night) 18%, transparent);
   color: var(--text-ink);
   font-family: var(--font-body);
-  animation: uply-fade-up 320ms ease-out both;
+  animation: rehearse-fade-up 320ms ease-out both;
 }
 
 .lessonTipLabel {
@@ -315,7 +315,7 @@
   border-radius: 50%;
   background: color-mix(in srgb, var(--bg-primary) 35%, transparent);
   pointer-events: none;
-  animation: uply-ripple 1.6s ease-out infinite;
+  animation: rehearse-ripple 1.6s ease-out infinite;
 }
 
 .micRippleDelay1 {

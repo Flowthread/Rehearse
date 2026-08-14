@@ -1,7 +1,7 @@
 import { useMemo } from "react";
 import { motion } from "motion/react";
 import theaterBg from "@/assets/imports/theater.jpg";
-import uplyIcon from "@/assets/imports/logo3-1.png";
+import rehearseIcon from "@/assets/imports/logo3-1.png";
 
 interface Props {
   userName: string;
@@ -134,9 +134,9 @@ export function TicketConfirmOverlay({ userName, showTitle, exiting }: Props) {
                 justifyContent: "flex-end", padding: "16px 22px",
               }}>
                 <div className="flex items-center gap-2 mb-2">
-                  <img src={uplyIcon} alt="" aria-hidden style={{ height: 22, width: "auto" }} />
+                  <img src={rehearseIcon} alt="" aria-hidden style={{ height: 22, width: "auto" }} />
                   <span style={{ fontFamily: "'Nunito', sans-serif", color: "rgba(255,255,255,0.7)", fontSize: "11px", letterSpacing: "0.14em", fontWeight: 600 }}>
-                    UPLY THEATER
+                    REHEARSE THEATER
                   </span>
                 </div>
                 <div style={{ fontFamily: "'Nunito', sans-serif", fontSize: "11px", fontWeight: 500, color: "rgba(255,255,255,0.72)", letterSpacing: "0.18em", textTransform: "uppercase", marginBottom: 3 }}>

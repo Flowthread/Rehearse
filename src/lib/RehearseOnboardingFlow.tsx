@@ -1,5 +1,5 @@
 /**
- * Uply Onboarding — Flow router
+ * Rehearse Onboarding — Flow router
  *
  * This is a reference example showing how to wire the modules together
  * AFTER your existing ticket / curtain screens. Drop into your App as
@@ -33,7 +33,7 @@ export type OnboardingStep =
   | "slogan"       // EPILOGUE — curtain-call slogan
   | "home";        // EPILOGUE — landing
 
-export interface UplyOnboardingFlowProps {
+export interface RehearseOnboardingFlowProps {
   /** Starting step (default: "stage"). Use this when wiring into your existing
    *  splash → ticket → curtain pipeline — hand off here after the curtain. */
   initialStep?: OnboardingStep;
@@ -47,12 +47,12 @@ export interface UplyOnboardingFlowProps {
   onFinish?: (result: { user?: User; goalId?: GoalId; bucket?: ReflectionBucket; archetype: ArchetypeId }) => void;
 }
 
-export default function UplyOnboardingFlow({
+export default function RehearseOnboardingFlow({
   initialStep = "stage",
   user,
   resolveArchetype = () => "quiet-observer",
   onFinish,
-}: UplyOnboardingFlowProps) {
+}: RehearseOnboardingFlowProps) {
   const [step, setStep] = useState<OnboardingStep>(initialStep);
   const [goalId, setGoalId] = useState<GoalId | undefined>();
   const [bucket, setBucket] = useState<ReflectionBucket | undefined>();
@@ -90,14 +90,14 @@ export default function UplyOnboardingFlow({
  * Minimal integration example (TypeScript)
  *
  *   // 1) in your app entry
- *   import "./uply/styles.css";
+ *   import "./rehearse/styles.css";
  *
  *   // 2) inside your existing App, after CurtainScreen finishes:
  *   {step === "curtain" && (
  *     <CurtainScreen onDone={() => setStep("onboarding")} />
  *   )}
  *   {step === "onboarding" && (
- *     <UplyOnboardingFlow
+ *     <RehearseOnboardingFlow
  *       user={{ name: registeredName }}
  *       resolveArchetype={() => computeArchetype(answers)}
  *       onFinish={({ goalId, bucket, archetype }) => {

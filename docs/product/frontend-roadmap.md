@@ -1,4 +1,4 @@
-# Uply Frontend Roadmap
+# Rehearse Frontend Roadmap
 
 ## 当前对齐原则
 

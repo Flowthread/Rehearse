@@ -8,12 +8,12 @@ import {
   type LessonMemoryCard,
 } from "./selfIntroCourse";
 
-export const COURSE_SCORE_STORAGE_KEY = "uply.courseScore";
-export const COURSE_STREAK_STORAGE_KEY = "uply.courseStreak";
+export const COURSE_SCORE_STORAGE_KEY = "rehearse.courseScore";
+export const COURSE_STREAK_STORAGE_KEY = "rehearse.courseStreak";
 
-const COMPLETED_LESSONS_STORAGE_KEY = "uply.completedLessons";
-const COURSE_PROGRESS_STORAGE_KEY = "uply.courseProgress";
-const INTRO_MEMORY_STORAGE_KEY = "uply.introMemory";
+const COMPLETED_LESSONS_STORAGE_KEY = "rehearse.completedLessons";
+const COURSE_PROGRESS_STORAGE_KEY = "rehearse.courseProgress";
+const INTRO_MEMORY_STORAGE_KEY = "rehearse.introMemory";
 
 function loadCompletedLessonCount(): number {
   if (typeof window === "undefined") return 0;

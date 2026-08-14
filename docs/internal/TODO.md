@@ -26,7 +26,7 @@
 
 ### [ ] 真实 SVG 物料导入
 **触发**: `.design/assets/{icons,illustrations}/` 目录占位中.
-**做什么**: 整理品牌图标 (ticket / bell / coffee / bar) 和插画 (theater-stage / silhouette-blur / uply-mascot) 进对应目录, 更新 `assets/README.md`.
+**做什么**: 整理品牌图标 (ticket / bell / coffee / bar) 和插画 (theater-stage / silhouette-blur / rehearse-mascot) 进对应目录, 更新 `assets/README.md`.
 
 ### [ ] Vercel preview vs production 区分
 **触发**: 2026-05-19 首次部署 `vercel --yes` 默认走了 production (后续应该按需用 `vercel` for preview, `vercel --prod` for production). 当前 main = production 是 OK 的, 但 feature 分支应该走 preview.
@@ -39,9 +39,9 @@
 ## Done
 
 ### [x] Vercel 部署链路接入 (2026-05-19)
-- 项目 link: `maxx1031s-projects/uply`
+- 项目 link: `maxx1031s-projects/rehearse`
 - 生产 URL (alias): https://uply-gilt.vercel.app
-- 控制台: https://vercel.com/maxx1031s-projects/uply
+- 控制台: https://vercel.com/maxx1031s-projects/rehearse
 - `.vercel/project.json` 落地 (gitignored)
 - 部署验证: `/` 200, `/api/realtime-token` 503 (无 OPENAI_API_KEY, 符合 useRealtime 的 graceful fallback)
 
