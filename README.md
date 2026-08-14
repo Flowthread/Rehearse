@@ -1,4 +1,4 @@
-# Rehearse： Networking is a stage. Rehearse helps rehearse.
+# Rehearse： Networking is a stage. Practice makes progress.
 
 ![Rehearse cover](docs/demo/rehearse-cover.png)
 
