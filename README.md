@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="src/assets/brand/rehearse-logo-stacked-dark.svg" />
+    <img src="src/assets/brand/rehearse-logo-stacked.svg" alt="Rehearse" width="300" />
+  </picture>
+</p>
+
 # Rehearse： Networking is a stage. Practice makes progress.
 
 ![Rehearse cover](docs/demo/rehearse-cover.png)

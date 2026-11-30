@@ -22,6 +22,21 @@
 | `bell.svg` | 按铃·开演 |
 | `ticket.svg` | 票根 |
 
+## Brand (`src/assets/brand/`)
+
+| 文件名 | 用途 |
+|---|---|
+| `rehearse-logo.svg` | 主 logo 横版 (图标 + 字标), 浅底 |
+| `rehearse-logo-dark.svg` | 主 logo 横版, 深底 |
+| `rehearse-logo-stacked.svg` | 竖版 (图标 + 字标 + slogan), README 头图 |
+| `rehearse-logo-stacked-dark.svg` | 竖版, 深底 |
+| `rehearse-mark.svg` | 图标 (favicon / 导航 / 票根) |
+| `rehearse-mark-mono.svg` | 单色图标 (印刷 / 单色场景) |
+| `rehearse-wordmark.svg` | 纯字标 |
+
+> 全部为矢量 SVG. 字标由 Fredoka SemiBold 转曲, 不依赖字体文件. 配色取自 `.design/tokens.css`.
+> 图形含义: 金色帷幕 (剧场) + 聚光灯下的笑脸 (低压力练习). 深底用 `-dark` 版本, 避免字标看不清.
+
 ## 使用规则
 
 - 引用插画用 `<img src="/assets/illustrations/xxx.svg" alt="" />`

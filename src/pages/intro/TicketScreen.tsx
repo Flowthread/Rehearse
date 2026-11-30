@@ -2,7 +2,7 @@ import { useState } from "react";
 import { motion } from "motion/react";
 import bgTexture from "@/assets/imports/___-1.jpg";
 import theaterBg from "@/assets/imports/theater.jpg";
-import rehearseIcon from "@/assets/imports/logo3-1.png";
+import rehearseIcon from "@/assets/brand/rehearse-mark.svg";
 
 interface Props {
   onClaim: (name: string) => void;

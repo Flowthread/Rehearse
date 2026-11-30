@@ -161,7 +161,7 @@ export function SloganScreen({ onDone }: { onDone: () => void }) {
         textAlign: "center", color: "var(--text-on-dark)",
       }}>
         <div className="rehearse-fade-up" style={{ animationDelay: ".2s" }}>
-          <RehearseMark size={48} dark />
+          <RehearseMark size={48} />
         </div>
         <div className="rehearse-serif rehearse-fade-up" style={{
           fontSize: 34, fontWeight: 600, lineHeight: 1.2, marginTop: 30,

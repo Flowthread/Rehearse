@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { motion } from "motion/react";
-import logo from "@/assets/imports/logo-2.png";
+import logo from "@/assets/brand/rehearse-logo.svg";
 
 interface Props {
   onDone: () => void;
@@ -26,7 +26,7 @@ export function SplashScreen({ onDone }: Props) {
       <motion.img
         src={logo}
         alt="REHEARSE"
-        style={{ width: 160, height: "auto" }}
+        style={{ width: 210, height: "auto" }}
         initial={{ opacity: 0, scale: 0.9 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.5, ease: [0.34, 1.56, 0.64, 1] }}
