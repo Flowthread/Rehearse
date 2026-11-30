@@ -5,20 +5,21 @@
  * at the app root for keyframe animations.
  */
 import { CSSProperties, useState } from "react";
+import markUrl from "@/assets/brand/rehearse-mark.svg";
 
 // ─────────────────────────────────────────────────────────────
-// Rehearse mark (smiley orb logo)
+// Rehearse mark (curtain up logo)
 // ─────────────────────────────────────────────────────────────
-export function RehearseMark({ size = 22, dark = false }: { size?: number; dark?: boolean }) {
-  const bg = dark ? "var(--accent-purple-mid)" : "var(--bg-lavender-soft)";
-  const fg = dark ? "var(--bg-lavender-soft)" : "var(--accent-purple-mid)";
+export function RehearseMark({ size = 22 }: { size?: number }) {
   return (
-    <svg width={size} height={size} viewBox="0 0 24 24">
-      <circle cx="12" cy="12" r="11" fill={bg} />
-      <circle cx="9" cy="10" r="1.3" fill={fg} />
-      <circle cx="15" cy="10" r="1.3" fill={fg} />
-      <path d="M8.5 13.5 Q12 16 15.5 13.5" stroke={fg} strokeWidth="1.4" strokeLinecap="round" fill="none" />
-    </svg>
+    <img
+      src={markUrl}
+      alt=""
+      aria-hidden
+      width={size}
+      height={size}
+      style={{ display: "block" }}
+    />
   );
 }
 

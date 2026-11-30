@@ -359,7 +359,7 @@ PDF 示例: 紫色发光人形 (剪影) · 紫色 Rehearse 笑脸头像 · Rehea
 
 | Component | Path | Purpose | Used In |
 |---|---|---|---|
-| `RehearseMark` | `components/ui/RehearseUI.tsx:12` | SVG 笑脸 orb 品牌 logo, dark/light | AnalyzingScreen, SloganScreen |
+| `RehearseMark` | `components/ui/RehearseUI.tsx:12` | 品牌 logo (金色幕布 + 笑脸), 引用 `assets/brand/rehearse-mark.svg` | AnalyzingScreen, SloganScreen |
 | `PrimaryBtn` | `components/ui/RehearseUI.tsx:28` | 渐变胶囊主按钮 h=54, disabled/glow | ResultScreen, ReflectionScreen, GoalScreen |
 | `GhostBtn` | `components/ui/RehearseUI.tsx:57` | 透明文字按钮 (lavender) | (未在主线使用) |
 | `Chip` | `components/ui/RehearseUI.tsx:72` | 椭圆胶囊标签, dark/light + blur | StageScreen scene chip |

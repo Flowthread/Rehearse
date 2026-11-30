@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Rehearse">
+  <title>Rehearse</title>
+  <defs>
+    <linearGradient id="mk-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#241C63"/>
+      <stop offset="0.5" stop-color="#281E6E"/>
+      <stop offset="1" stop-color="#544AC4"/>
+    </linearGradient>
+    <linearGradient id="mk-gold" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FFE7A3"/>
+      <stop offset="0.45" stop-color="#FCD34D"/>
+      <stop offset="1" stop-color="#F5A524"/>
+    </linearGradient>
+    <linearGradient id="mk-cur" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#1B1450"/>
+      <stop offset="0.55" stop-color="#3B2F96"/>
+      <stop offset="1" stop-color="#5A4AD9"/>
+    </linearGradient>
+    <radialGradient id="mk-stage" cx="0.5" cy="0.52" r="0.78">
+      <stop offset="0" stop-color="#FFFEFA"/>
+      <stop offset="0.45" stop-color="#FCF3DC"/>
+      <stop offset="1" stop-color="#F0DDB2"/>
+    </radialGradient>
+    <linearGradient id="mk-shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6B4B00" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#6B4B00" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mk-floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C9A25C" stop-opacity="0"/>
+      <stop offset="1" stop-color="#C9A25C" stop-opacity="0.30"/>
+    </linearGradient>
+    <clipPath id="mk-clip"><rect width="120" height="120" rx="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#mk-clip)">
+    <rect width="120" height="120" fill="url(#mk-bg)"/>
+    <rect y="18" width="120" height="102" fill="url(#mk-stage)"/>
+    <rect y="18" width="120" height="22" fill="url(#mk-shade)"/>
+    <rect y="98" width="120" height="22" fill="url(#mk-floor)"/>
+    <g fill="#FCD34D" opacity="0.9"><path d="M84.00,26.00 L85.80,30.20 L90.00,32.00 L85.80,33.80 L84.00,38.00 L82.20,33.80 L78.00,32.00 L82.20,30.20 Z"/></g>
+    <g fill="url(#mk-cur)"><path d="M0,0 H30 C29,22 22,42 20,62 C18,80 24,98 29,112 C31,116 32,118 33,120 H0 Z"/><path d="M120,0 H90 C91,22 98,42 100,62 C102,80 96,98 91,112 C89,116 88,118 87,120 H120 Z"/></g>
+    <g fill="none" stroke="#9C8FF0" stroke-opacity="0.36" stroke-width="2.2" stroke-linecap="round"><path d="M9,0 C8,22 8,42 7,62 C5,80 12,98 11,112"/><path d="M18,0 C17,22 16,42 14,62 C12,80 20,98 20,112"/><path d="M111,0 C112,22 112,42 113,62 C115,80 108,98 109,112"/><path d="M102,0 C103,22 104,42 106,62 C108,80 100,98 100,112"/></g>
+    <g fill="none" stroke="url(#mk-gold)" stroke-width="1.9" stroke-linecap="round">
+      <path d="M30,0 C29,22 22,42 20,62 C18,80 24,98 29,112 C31,116 32,118 33,120"/><path d="M90,0 C91,22 98,42 100,62 C102,80 96,98 91,112 C89,116 88,118 87,120"/>
+    </g>
+    <path d="M0,0 H120 V18 A12,6.8 0 0 1 96,18 A12,6.8 0 0 1 72,18 A12,6.8 0 0 1 48,18 A12,6.8 0 0 1 24,18 A12,6.8 0 0 1 0,18 Z" fill="url(#mk-gold)"/>
+    <path d="M0,0 H120 V18 A12,6.8 0 0 1 96,18 A12,6.8 0 0 1 72,18 A12,6.8 0 0 1 48,18 A12,6.8 0 0 1 24,18 A12,6.8 0 0 1 0,18 Z" fill="none" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="1.1"/>
+    <g stroke="#A96100" stroke-opacity="0.18" stroke-width="1.5" stroke-linecap="round"><path d="M12,2.5 V16"/><path d="M36,2.5 V17"/><path d="M60,2.5 V18"/><path d="M84,2.5 V17"/><path d="M108,2.5 V16"/></g>
+    <circle cx="46.5" cy="63.5" r="5.4" fill="#281E6E"/><circle cx="73.5" cy="63.5" r="5.4" fill="#281E6E"/><path d="M44.2,76.5 Q60,92 75.8,76.5" fill="none" stroke="#281E6E" stroke-width="6.9" stroke-linecap="round"/>
+    <rect x="0.75" y="0.75" width="118.5" height="118.5" rx="27.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+  </g>
+</svg>
